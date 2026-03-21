@@ -6,8 +6,7 @@ on:
       AZURE_CREDENTIALS:
       AZURE_CLIENT_ID:
       AZURE_TENANT_ID:
-      AZURE_SUBSCRIPTION:
-      
+      AZURE_SUBSCRIPTION_ID:
         required: true
 
        
